@@ -1,0 +1,18 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: fenrir
+  labels:
+    app.kubernetes.io/name: fenrir
+spec:
+  rules:
+  - host: <Host_name>
+    http:
+      paths:
+      - pathType: <prefix of host name>
+        path: "/"
+        backend:
+          service:
+            name: fenrir-frontend 
+            port: 
+              number: 80

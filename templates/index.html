@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fenrir</title>
+</head>
+<body>
+    <p>this is my first k8s app on 21/08/2025 at 10:26 AM</p>
+    #environment variables
+    {% for key, value in env.items() %}
+    <p>{{key}}:{{value}}</p>
+    {% endfor %}
+</body>
+<style>
+    body{
+        background-color: rgb(189, 95, 18);
+        color: pink;
+    }
+</style>
+</html>
